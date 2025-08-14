@@ -1,0 +1,2 @@
+CUserssharmOneDriveDesktopAutomationOpenCartApplicationOpenCartApplication
+mvn clean test
